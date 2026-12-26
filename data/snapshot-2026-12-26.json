@@ -1,0 +1,36 @@
+{
+  "snapshot_date": "2026-12-26",
+  "source": "https://mandacue.com/about",
+  "guide_url": "https://mandacue.com/guides/hsk-3-0-frequency",
+  "license": "CC-BY-4.0",
+  "syllabus_standard": "CLEC HSK 3.0 (November 2025 revision, launched globally December 13, 2026)",
+  "episodes": {
+    "total": 2484,
+    "videos": 1656,
+    "podcasts": 828
+  },
+  "creators": 485,
+  "series": 6,
+  "categories": 6,
+  "graded_reading": {
+    "books": 97,
+    "chapters": 629
+  },
+  "dictionary": {
+    "manifest_generated_at": "2026-12-15T04:00:38.000Z",
+    "purified_tier_a_deployed_at": "2026-12-26",
+    "unique_headwords": 57184,
+    "total_senses": 58382,
+    "tier_a_indexable_words": 7740,
+    "tier_b_other_words": 49444
+  },
+  "hsk_distribution": [
+    { "band": "HSK 1", "clec_nov_2025_cumulative_words": 300, "total_episodes": 108, "share_pct": 4.3, "video_episodes": 51, "podcast_episodes": 57 },
+    { "band": "HSK 2", "clec_nov_2025_cumulative_words": 500, "total_episodes": 204, "share_pct": 8.2, "video_episodes": 127, "podcast_episodes": 77 },
+    { "band": "HSK 3", "clec_nov_2025_cumulative_words": 1000, "total_episodes": 332, "share_pct": 13.4, "video_episodes": 195, "podcast_episodes": 137 },
+    { "band": "HSK 4", "clec_nov_2025_cumulative_words": 2000, "total_episodes": 472, "share_pct": 19.0, "video_episodes": 368, "podcast_episodes": 104 },
+    { "band": "HSK 5", "clec_nov_2025_cumulative_words": 3600, "total_episodes": 890, "share_pct": 35.8, "video_episodes": 663, "podcast_episodes": 227 },
+    { "band": "HSK 6", "clec_nov_2025_cumulative_words": 5400, "total_episodes": 367, "share_pct": 14.8, "video_episodes": 186, "podcast_episodes": 181 },
+    { "band": "HSK 7+", "clec_nov_2025_cumulative_words": 11000, "total_episodes": 111, "share_pct": 4.5, "video_episodes": 66, "podcast_episodes": 45 }
+  ]
+}
